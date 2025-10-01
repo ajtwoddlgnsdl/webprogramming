@@ -1,0 +1,30 @@
+p {
+    color: blue;
+    font-size: 80pt;
+}
+
+h2 {
+    color: green;
+    font-size: 40pt;
+}
+
+#article-content {
+    color: red;
+    font-size: 60pt;
+    /* margin-left: 200px; */
+    margin: 0px 200px;
+    border: 20px solid blue;
+    /* border-width:30px;
+    border-style: solid;
+    border-color: blue; */
+    border-radius: 10px;
+    padding-left: 20px;
+}
+
+.highlight {
+    background-color: yellow;
+}
+
+#about h2 {
+    background-color: red;
+}
